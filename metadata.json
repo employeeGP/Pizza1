@@ -1,0 +1,8 @@
+{
+  "name": "PizzaStock Pro (Thai)",
+  "description": "A Thai-first inventory and food cost calculation app for pizza restaurants featuring Gemini-powered image analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
